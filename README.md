@@ -2,6 +2,26 @@
 
 第三方基于 PCL（Plain Craft Launcher 2）独立进行的二次创作，**非 PCL 官方作品**。
 
+![界面预览](preview.png)
+
+## 下载
+
+**[⬇ 点这里下载最新版](https://github.com/zhanglangMC/pcl-roach-launcher/releases/latest)**
+
+- `PCL-Roach-Launcher-v1.0.zip` — 启动器本体（3.3 MB）
+- `PCL-Roach-Launcher-v1.0-source.zip` — 完整源码（15.4 MB）
+
+解压后双击 `PCL 蟑螂之家启动器.exe` 启动。**要把整个文件夹一起解压**，只拷 exe 会缺依赖跑不起来。
+
+## 改了什么
+
+- 左侧竖排导航，蓝色主题
+- 主页「已下载的版本」列表收短，最多显示 8 个，多余的会提示「还有 N 个」
+- 主页新增「特别鸣谢」与声明卡片
+- 「更多」页精简，只保留关于、声明、法律信息、许可
+
+**启动逻辑一行没动**，功能全部沿用 PCL2，只改了界面外观。
+
 ## 来源与授权
 
 - 原项目：Plain Craft Launcher 2（PCL2）
@@ -16,20 +36,6 @@
 3. 在「关于」页面首位保留龙腾猫跃署名与赞助链接，并公开源码；
 4. 继续附带并使用原 `LICENCE` 文件作为指南；
 5. 界面主要色相为蓝色。
-
-## 修改内容
-
-- 深色界面主题（蓝色主色相）
-- 左侧竖向导航，右侧账号与启动面板
-- 主页显示「已下载的版本」列表、「特别鸣谢」与声明
-- 应用名称、图标与本仓库说明
-
-## 下载
-
-请到 [Releases](https://github.com/zhanglangMC/pcl-roach-launcher/releases/latest) 页面下载 `PCL-Roach-Launcher-v1.0.zip`，
-解压后双击 `PCL 蟑螂之家启动器.exe` 启动，**需整个文件夹一起解压**。
-
-同一页面附带的 `PCL-Roach-Launcher-v1.0-source.zip` 为完整源码包（VB.NET + WPF，需 VS2022 编译）。
 
 ## 声明
 
