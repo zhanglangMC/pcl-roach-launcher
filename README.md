@@ -26,8 +26,10 @@
 
 ## 下载
 
-请到 [Releases](https://github.com/zhanglangMC/pcl-roach-launcher/releases/latest) 页面下载最新 `*.zip`，
+请到 [Releases](https://github.com/zhanglangMC/pcl-roach-launcher/releases/latest) 页面下载 `PCL-Roach-Launcher-v1.0.zip`，
 解压后双击 `PCL 蟑螂之家启动器.exe` 启动，**需整个文件夹一起解压**。
+
+同一页面附带的 `PCL-Roach-Launcher-v1.0-source.zip` 为完整源码包（VB.NET + WPF，需 VS2022 编译）。
 
 ## 声明
 
