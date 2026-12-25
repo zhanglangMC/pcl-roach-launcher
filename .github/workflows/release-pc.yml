@@ -1,0 +1,37 @@
+name: Release PC 2.0.1
+
+on:
+  push:
+    paths:
+      - 'CHANGELOG-2.0.1.md'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Download packages from mirror
+        run: |
+          set -e
+          curl -fL --retry 3 -o PCL-Roach-Launcher-v2.0.1.zip https://pcl-roach.surge.sh/PCL-Roach-Launcher-v2.0.1.zip
+          curl -fL --retry 3 -o PCL-Roach-Launcher-v2.0.1-source.zip https://pcl-roach.surge.sh/PCL-Roach-Launcher-v2.0.1-source.zip
+          ls -lh *.zip
+          sha256sum *.zip
+
+      - name: Publish release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v2.0.1
+          name: PCL 蟑螂之家 2.0.1
+          body_path: CHANGELOG-2.0.1.md
+          files: |
+            PCL-Roach-Launcher-v2.0.1.zip
+            PCL-Roach-Launcher-v2.0.1-source.zip
+          prerelease: false
+          make_latest: true
